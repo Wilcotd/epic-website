@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Epic brand – from Figma Dev-Piexels file */
+    --background: 45 20% 97%;
+    --foreground: 244 74% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 244 74% 14%;
+    --primary: 244 74% 14%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 20% 96%;
+    --secondary-foreground: 244 74% 14%;
+    --muted: 45 25% 96%;
+    --muted-foreground: 240 5% 45%;
+    --accent: 24 100% 57%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --border: 30 10% 90%;
+    --input: 30 10% 90%;
+    --ring: 244 74% 14%;
+    --epic-dark: 244 74% 14%;
+    --epic-orange: 24 100% 57%;
+    --epic-blue: 237 100% 67%;
+    --section-spacing: 5rem;
+    --container-padding: 1.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
